@@ -1,3 +1,3 @@
 # apnacollege-demo
 this is my first git  repository
-Author- Sakshi
+Author- Sakshi the fashion icon
